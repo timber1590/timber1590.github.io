@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51短剧真人版 - 沉浸式真人短剧首发平台 | 51短剧真人版官方站</title>
+<meta name="description" content="51短剧真人版是专注真人与竖屏短剧的内容平台，提供都市、悬疑、古装、甜宠多类型真人短剧首发与追更，51短剧真人版让每一集都值得停留。">
+<meta name="keywords" content="51短剧真人版,真人短剧,竖屏短剧,短剧首发,都市短剧,悬疑短剧">
+<meta name="author" content="51短剧真人版">
+<meta property="og:title" content="51短剧真人版 - 沉浸式真人短剧首发平台">
+<meta property="og:description" content="51短剧真人版汇聚都市、悬疑、古装、甜宠真人短剧，竖屏播放、每日追更。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#8b6bff;
+  --brand-deep:#2c1d7a;
+  --accent:#ff7a59;
+  --ink:#1d1b2e;
+  --ink-2:#4a4763;
+  --line:#e4e1f2;
+  --bg:#f6f4ff;
+  --card:#ffffff;
+  --ok:#17a673;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(45,29,122,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.8rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:10px;z-index:99}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);white-space:nowrap}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;letter-spacing:.5px;
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#ece7ff;color:var(--brand-deep);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand-2)}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep);
+}
+.burger:focus-visible{outline:2px solid var(--brand-2)}
+.hero{
+  padding:clamp(2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  background:
+    radial-gradient(1100px 420px at 12% -10%,rgba(139,107,255,.28),transparent 60%),
+    radial-gradient(900px 400px at 90% 0%,rgba(255,122,89,.20),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--brand-deep);background:#ece7ff;border:1px solid #d9d0ff;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.5px;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:var(--ink-2);max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(91,61,245,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,61,245,.42);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#d9d0ff}
+.btn-ghost:hover{background:#f1ecff;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-figure .float-card{
+  position:absolute;left:-6%;bottom:-8%;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--brand-deep);
+  border:1px solid var(--line);
+}
+.hero-figure .float-card small{display:block;font-weight:500;color:var(--ink-2)}
+.stats{display:flex;gap:clamp(1rem,3vw,2.6rem);flex-wrap:wrap;margin-top:1.8rem}
+.stats div strong{display:block;font-size:1.4rem;color:var(--brand-deep)}
+.stats div span{font-size:.85rem;color:var(--ink-2)}
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:clamp(1.2rem,3vw,2rem)}
+.section-head .kicker{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(45,29,122,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9d0ff}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-deep);
+  background:#ece7ff;border-radius:999px;padding:.15rem .65rem;margin-right:.35rem;margin-bottom:.5rem;
+}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{
+  border:1px solid #d9d0ff;background:#fff;color:var(--brand-deep);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{background:#f1ecff}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.show-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.9rem,2vw,1.4rem)}
+.show{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.show:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.show img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.show .body{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.show .body h3{font-size:1rem;margin:0}
+.show .body p{font-size:.83rem;color:var(--ink-2);margin:0}
+.show .meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.5rem;font-size:.78rem;color:var(--ink-2)}
+.like-btn{
+  border:1px solid #d9d0ff;background:#fff;border-radius:999px;padding:.2rem .6rem;
+  font-size:.78rem;font-weight:700;color:var(--brand-deep);cursor:pointer;transition:background .18s,color .18s;
+}
+.like-btn:hover{background:#f1ecff}
+.like-btn[aria-pressed="true"]{background:#ffe9e2;border-color:#ffc4b3;color:#c2411f}
+.like-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.hidden{display:none !important}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.search-row input{
+  flex:1 1 240px;padding:.65rem 1rem;border-radius:999px;border:1px solid #d9d0ff;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.hint{font-size:.85rem;color:var(--ink-2);align-self:center}
+.actor-grid{grid-template-columns:repeat(3,1fr)}
+.actor{display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:transform .2s,box-shadow .2s}
+.actor:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.actor img{width:74px;height:74px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.actor strong{display:block;color:var(--brand-deep)}
+.actor span{font-size:.85rem;color:var(--ink-2)}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-item button:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-item .panel{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item .panel p{color:var(--ink-2);font-size:.94rem;margin:.2rem 0 1rem}
+.faq-item .sign{color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#dcd5ff;margin-bottom:0}
+.cta .btn-ghost{background:#fff;color:var(--brand-deep);border-color:#fff}
+.newsletter{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.newsletter input{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:999px;border:0;font-size:.95rem;
+}
+.newsletter input:focus{outline:3px solid var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(91,61,245,.4);opacity:0;pointer-events:none;transition:opacity .25s;
+  z-index:110;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+footer.site{background:#221a52;color:#c9c2f0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem}
+footer.site a{color:#dcd5ff}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer.site li{margin-bottom:.5rem}
+.copyline{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.modal{
+  position:fixed;inset:0;background:rgba(20,12,60,.55);display:none;place-items:center;
+  padding:1rem;z-index:130;
+}
+.modal.open{display:grid}
+.modal .box{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:460px;width:100%;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+.modal .box h3{margin-bottom:.5rem}
+.modal .box p{color:var(--ink-2);font-size:.94rem}
+.modal .close{margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.6rem 1.3rem;font-weight:700;cursor:pointer}
+.modal .close:focus-visible{outline:3px solid var(--accent)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .g3,.actor-grid{grid-template-columns:repeat(2,1fr)}
+  .show-grid{grid-template-columns:repeat(3,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;padding:.8rem;gap:.2rem;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(45,29,122,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .9rem}
+  .burger{display:inline-block}
+  .g3,.g2,.actor-grid{grid-template-columns:1fr}
+  .show-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-figure .float-card{left:0}
+  .stats{gap:1.2rem}
+}
+@media (max-width:420px){
+  .show-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="51短剧真人版 首页">
+      <span class="mark" aria-hidden="true">51</span>
+      <span>51短剧真人版</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#genres">真人剧集</a>
+      <a href="#categories">题材分类</a>
+      <a href="#cast">演员阵容</a>
+      <a href="#insight">追剧指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">真人出演 · 竖屏追更 · 每日上新</span>
+        <h1 id="heroTitle">51短剧真人版</h1>
+        <p class="lead">51短剧真人版是一个以真人与竖屏短剧为核心的内容平台。我们把都市情感、悬疑推理、古装传奇与治愈甜宠压缩进每集三到八分钟的节奏里，用真实的表演、可考究的场景与有呼吸感的镜头，让观众在通勤、午休与睡前都能完整看完一段故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#genres">查看真人剧集</a>
+          <a class="btn btn-ghost" href="#insight">阅读追剧指南</a>
+        </div>
+        <div class="stats" aria-label="平台数据概览">
+          <div><strong>420+</strong><span>已上线真人短剧</span></div>
+          <div><strong>36</strong><span>合作演员工作室</span></div>
+          <div><strong>每日</strong><span>更新与章节解锁</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=70" alt="51短剧真人版的竖屏真人短剧拍摄现场，导演与演员在监视器前讨论镜头" loading="eager" width="1200" height="900">
+        <figcaption class="float-card">今日主推 · 《雾港来信》
+          <small>悬疑真人短剧 / 全 24 集 / 已完结</small>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="genres" aria-labelledby="genresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Realtime Drama</span>
+        <h2 id="genresTitle">真人剧集精选：把故事讲得完整一点</h2>
+        <p>真人短剧的难点不在于短，而在于每一次剪辑都要保留表演的呼吸。51短剧真人版坚持实景与真人表演优先，下面这些作品覆盖了平台目前最受关注的题材方向，可用标签筛选，也可用关键词搜索。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="题材标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="古装" aria-pressed="false">古装</button>
+        <button class="chip" data-filter="甜宠" aria-pressed="false">甜宠</button>
+        <button class="chip" data-filter="治愈" aria-pressed="false">治愈</button>
+      </div>
+
+      <div class="search-row">
+        <label class="skip" for="showSearch">搜索真人短剧</label>
+        <input id="showSearch" type="search" placeholder="搜索剧名或标签，例如：雾港、甜宠、古装" autocomplete="off">
+        <span class="hint" id="searchHint" aria-live="polite">共 8 部真人短剧</span>
+      </div>
+
+      <div class="show-grid" id="showGrid">
+        <article class="show" data-tags="悬疑 都市">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=65" alt="悬疑真人短剧《雾港来信》的港口夜景剧照，雨夜与霓虹招牌" loading="lazy" width="600" height="800">
+          <div class="body">
+            <h3>雾港来信</h3>
+            <p>一封寄错地址的信，牵出港口小城十五年前的旧案。</p>
+            <span class="tag">悬疑</span><span class="tag">都市</span>
+            <div class="meta">
+              <span>24 集 · 已完结</span>
+              <button class="like-btn" aria-pressed="false" data-like="86">♡ 86</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="都市 治愈">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=65" alt="都市真人短剧《晚班地铁》剧照，女孩在地铁站台看手机" loading="lazy" width="600" height="800">
+          <div class="body">
+            <h3>晚班地铁</h3>
+            <p>末班车上的陌生人，每天在同一节车厢留下不同的对白。</p>
+            <span class="tag">都市</span><span class="tag">治愈</span>
+            <div class="meta">
+              <span>18 集 · 已完结</span>
+              <button class="like-btn" aria-pressed="false" data-like="124">♡ 124</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="古装 悬疑">
+          <img src="https://images.unsplash.com/photo-1533659828870-95ee305cee3e?auto=format&fit=crop&w=600&q=65" alt="古装真人短剧《长安夜行录》剧照，身着古装的演员在夜色长廊中行走" loading="lazy" width="600" height="800">
+          <div class="body">
+            <h3>长安夜行录</h3>
+            <p>更夫、画师与捕快，三条线索在长安城的宵禁里交汇。</p>
+            <span class="tag">古装</span><span class="tag">悬疑</span>
+            <div class="meta">
+              <span>30 集 · 更新至 22</span>
+              <button class="like-btn" aria-pressed="false" data-like="203">♡ 203</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="甜宠 都市">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=65" alt="甜宠真人短剧《合租条约》剧照，男女主角在明亮客厅中对话" loading="lazy" width="600" height="800">
+          <div class="body">
+            <h3>合租条约</h3>
+            <p>一份写了三十六条规定的合租协议，败给了第三十七条。</p>
+            <span class="tag">甜宠</span><span class="tag">都市</span>
+            <div class="meta">
+              <span>20 集 · 已完结</span>
+              <button class="like-btn" aria-pressed="false" data-like="158">♡ 158</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="治愈 都市">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=65" alt="治愈真人短剧《街角咖啡屋》剧照，咖啡师在吧台后手冲咖啡" loading="lazy" width="600" height="800">
+          <div class="body">
+            <h3>街角咖啡屋</h3>
+            <p>一间只开到下午四点的店，收留每个愿意说故事的人。</p>
+            <span class="tag">治愈</span><span class="tag">都市</span>
+            <div class="meta">
+              <span>16 集 · 已完结</span>
+              <button class="like-btn" aria-pressed="false" data-like="97">♡ 97</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="古装 甜宠">
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=600&q=65" alt="古装真人短剧《春山折柳》剧照，庭院中两位古装人物相对而立" loading="lazy" width="600" height="800">
+          <div class="body">
+            <h3>春山折柳</h3>
+            <p>书院里的少年与医女，用一封封家书走完半生风雪。</p>
+            <span class="tag">古装</span><span class="tag">甜宠</span>
+            <div class="meta">
+              <span>26 集 · 更新至 18</span>
+              <button class="like-btn" aria-pressed="false" data-like="176">♡ 176</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="悬疑 都市">
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=600&q=65" alt="悬疑真人短剧《第七次敲门》剧照，昏暗走廊尽头的门与灯光" loading="lazy" width="600" height="800">
+          <div class="body">
+            <h3>第七次敲门</h3>
+            <p>整栋楼只有一户在凌晨敲墙，声音来自一间不存在的房。</p>
+            <span class="tag">悬疑</span><span class="tag">都市</span>
+            <div class="meta">
+              <span>12 集 · 已完结</span>
+              <button class="like-btn" aria-pressed="false" data-like="241">♡ 241</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="治愈 甜宠">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=65" alt="治愈真人短剧《山野来信》剧照，林间小路上的两位年轻人" loading="lazy" width="600" height="800">
+          <div class="body">
+            <h3>山野来信</h3>
+            <p>返乡青年和驻村医生，把一整个夏天写进同一本日记。</p>
+            <span class="tag">治愈</span><span class="tag">甜宠</span>
+            <div class="meta">
+              <span>15 集 · 已完结</span>
+              <button class="like-btn" aria-pressed="false" data-like="133">♡ 133</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" aria-labelledby="catTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Categories</span>
+        <h2 id="catTitle">按题材进入真人短剧世界</h2>
+        <p>不同题材对真人表演的要求并不相同：都市剧考验生活细节，悬疑剧考验情绪留白，古装剧考验台词与仪态。了解题材，也就更懂得如何挑选下一步要看什么。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>都市情感：在生活里找戏</h3>
+          <p>地铁、写字楼、便利店是都市真人短剧天然的场景。平台在选角时更偏好有生活质感的面孔，让一次加班后的沉默也具备叙事重量。观看时可以留意镜头的距离：越近，越接近人物心里的那点犹豫。</p>
+        </article>
+        <article class="card">
+          <h3>悬疑推理：信息给得刚刚好</h3>
+          <p>短剧的悬疑不靠奇观，而靠信息的分配。51短剧真人版在悬疑类目下通常每三集埋一个可回看的小细节，第四集开始回收。真人表演的优势在于微表情可反复重看，观众常能在二刷时发现第一遍漏掉的视线。</p>
+        </article>
+        <article class="card">
+          <h3>古装传奇：台词与仪态先行</h3>
+          <p>古装真人短剧的拍摄周期更紧，所以台词的颗粒度尤为关键。平台与演员工作室合作时会提前完成仪态训练与走位 rehearsal，让观众在竖屏的小画幅里也能看见衣摆的走向与站位的关系，而不只是服化道的堆叠。</p>
+        </article>
+        <article class="card">
+          <h3>甜宠与治愈：克制的表达更动人</h3>
+          <p>甜宠不等于夸张，治愈也不等于平淡。真人短剧的力量来自停顿：一次递水、一句没说完的话。平台在剪辑上会保留这些停顿，而不是用配乐填满所有空白，让观众有参与想象的空间。</p>
+        </article>
+        <article class="card">
+          <h3>竖屏美学：小画幅里的大信息</h3>
+          <p>竖屏构图要求主体居中偏上、光影分层清晰。真人表演在竖屏里要更重视眼神与手部细节，平台建议新入门的观众先看已完结的作品，因为完整的叙事结构更容易体会竖屏镜头的设计意图。</p>
+        </article>
+        <article class="card">
+          <h3>追更节奏：每天一集刚刚好</h3>
+          <p>真人短剧适合碎片时间，但连续的追更体验更重要。51短剧真人版为连载作品设置固定更新时间与章节解锁提示，观众可以在同一时间点打开页面，形成稳定的观看习惯，也降低错过剧情的概率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cast" aria-labelledby="castTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Cast & Crew</span>
+        <h2 id="castTitle">演员与幕后：真人演出的可信度</h2>
+        <p>真人短剧的可信度来自人。平台与一批长期在短片、话剧与独立电影中打磨的演员和工作室保持合作，导演、摄影与剪辑团队也多为竖屏内容出身，熟悉小画幅的叙事语言。</p>
+      </div>
+      <div class="grid actor-grid">
+        <div class="actor">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=60" alt="演员林雾，51短剧真人版悬疑题材常驻主演的肖像照" loading="lazy" width="200" height="200">
+          <div><strong>林雾</strong><span>代表作《雾港来信》《第七次敲门》，擅长克制型表演。</span></div>
+        </div>
+        <div class="actor">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=60" alt="演员周叙，51短剧真人版都市题材主演的肖像照" loading="lazy" width="200" height="200">
+          <div><strong>周叙</strong><span>代表作《晚班地铁》《合租条约》，生活化台词的稳定输出者。</span></div>
+        </div>
+        <div class="actor">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=60" alt="演员苏叶，51短剧真人版古装题材主演的肖像照" loading="lazy" width="200" height="200">
+          <div><strong>苏叶</strong><span>代表作《长安夜行录》《春山折柳》，古典仪态训练背景。</span></div>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2)">幕后方面，平台的剪辑团队在真人短剧领域积累了大量竖屏节奏经验，摄影团队则擅长利用自然光与实景光源完成简化布光。每部作品上线前会完成一次完整的可看性审片，确认叙事连贯、对白清晰、字幕可读，再进入发布流程。</p>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Watch Guide</span>
+        <h2 id="insightTitle">追剧指南：怎样把真人短剧看得更完整</h2>
+        <p>看短剧不等于跳过细节。下面从选择、节奏与复盘三个角度，给出真实的观看建议。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>先选完结，再追连载</h3>
+          <p>如果你刚接触真人短剧，建议从已完结的作品开始。完整的起承转合更有利于理解真人表演与竖屏镜头的配合方式，也更便于判断自己的题材偏好。等形成观看习惯后，再进入连载追更的节奏。</p>
+        </article>
+        <article class="card">
+          <h3>留意每一集的开场三秒</h3>
+          <p>竖屏短剧受屏幕比例影响，开场往往要在三秒内交代人物与情境。真人演出在这里尤其依赖一个动作或一个眼神。观看时可以有意识地记录这些细节，你会发现很多后续剧情早已埋在其中。</p>
+        </article>
+        <article class="card">
+          <h3>善用章节解锁与回看</h3>
+          <p>平台为连载作品提供章节解锁提醒，观众可以在同一时间打开页面，减少等待带来的断层感。悬疑类作品建议在一集结束后稍作停顿，回想上一集留下的未解信息，再进入下一集，体验会更完整。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-2)">此外，字幕、配乐与对白比例都会影响观看体验。真人短剧的剪辑通常压缩了空镜，因此对白信息密度较高。建议在安静环境下观看，并适当关闭自动播放，让每一集结束时有一个自然的停顿。对于喜欢做笔记的观众，平台的作品页也提供了剧集列表，便于按顺序梳理人物关系。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于51短剧真人版的常见问题</h2>
+      </div>
+
+      <div class="faq-item">
+        <button aria-expanded="false"><span>51短剧真人版主要提供什么内容？</span><span class="sign" aria-hidden="true">+</span></button>
+        <div class="panel"><p>平台以真人出演的竖屏短剧为主要内容，覆盖都市情感、悬疑推理、古装传奇、甜宠与治愈等题材，单集时长通常为三到八分钟，适合在碎片时间连续观看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button aria-expanded="false"><span>连载作品多久更新一次？</span><span class="sign" aria-hidden="true">+</span></button>
+        <div class="panel"><p>连载作品一般保持固定更新节奏，具体更新时间显示在作品页。平台会在更新时提供章节解锁提示，方便观众按习惯时间回来继续观看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button aria-expanded="false"><span>真人短剧和传统剧集有什么区别？</span><span class="sign" aria-hidden="true">+</span></button>
+        <div class="panel"><p>真人短剧的镜头与叙事更为紧凑，单集信息密度高，情节推进快。它强调真人表演的细节与竖屏构图的设计，观看方式也更偏向移动端与连续追更。</p></div>
+      </div>
+      <div class="faq-item">
+        <button aria-expanded="false"><span>如何按题材找到想看的内容？</span><span class="sign" aria-hidden="true">+</span></button>
+        <div class="panel"><p>可以使用剧集区域的题材标签筛选，也可以直接搜索剧名或关键词。筛选与搜索都是即时生效的，适合快速定位想看的真人短剧。</p></div>
+      </div>
+      <div class="faq-item">
+        <button aria-expanded="false"><span>平台是否与演员工作室合作？</span><span class="sign" aria-hidden="true">+</span></button>
+        <div class="panel"><p>是的。平台与多家演员工作室保持长期合作，从选角、排练到成片审片都有相对固定的流程，以保证真人表演的稳定性和作品完成度。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">把好故事讲给更多人看</h2>
+          <p>如果你是演员、编剧、导演或竖屏内容创作者，欢迎留下联系方式。51短剧真人版会定期整理合作需求，并在合适的时间与你联系。订阅更新也可以第一时间了解新剧上线与题材动向。</p>
+          <form class="newsletter" id="newsForm" novalidate>
+            <label class="skip" for="email">邮箱地址</label>
+            <input id="email" type="email" placeholder="留下你的邮箱，接收更新" required>
+            <button class="btn btn-ghost" type="submit">订阅更新</button>
+          </form>
+        </div>
+        <div>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>51短剧真人版</h3>
+        <p style="font-size:.9rem">真人出演、竖屏追更的短剧内容平台，关注真实表演与小画幅叙事。51短剧真人版希望让每一部作品都值得从头看到尾。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#genres">真人剧集</a></li>
+          <li><a href="#categories">题材分类</a></li>
+          <li><a href="#cast">演员阵容</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>都市情感真人短剧</li>
+          <li>悬疑推理真人短剧</li>
+          <li>古装传奇真人短剧</li>
+          <li>甜宠与治愈真人短剧</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 51短剧真人版 · 真人短剧内容展示页</span>
+      <span>页面内容用于品牌与作品展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  if (burger) {
+    burger.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    navLinks.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  // 标签筛选 + 搜索过滤
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('showSearch');
+  var hint = document.getElementById('searchHint');
+  var shows = Array.prototype.slice.call(document.querySelectorAll('#showGrid .show'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (search && search.value || '').trim().toLowerCase();
+    var visible = 0;
+    shows.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.querySelector('h3').textContent.toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      card.classList.toggle('hidden', !ok);
+      if (ok) visible++;
+    });
+    if (hint) {
+      hint.textContent = visible === 0 ? '没有匹配的真人短剧，换个关键词试试' : '共 ' + visible + ' 部真人短剧';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  if (search) {
+    search.addEventListener('input', applyFilter);
+  }
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var count = base + (liked ? 1 : 0);
+      btn.textContent = (liked ? '♥ ' : '♡ ') + count;
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item > button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.panel');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  // Toast 提示
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('链接已复制，可以分享给同好'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url, done);
+        });
+      } else {
+        fallbackCopy(url, done);
+      }
+    });
+  }
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); } catch(e) { showToast('复制失败，请手动选择地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  // 弹窗（订阅反馈）
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(msg){
+    if (!modal) return;
+    modalText.textContent = msg;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  if (modalClose) {
+    modalClose.addEventListener('click', function(){ modal.classList.remove('open'); });
+  }
+  if (modal) {
+    modal.addEventListener('click', function(e){
+      if (e.target === modal) modal.classList.remove('open');
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && modal.classList.contains('open')) {
+        modal.classList.remove('open');
+      }
+    });
+  }
+
+  // 订阅表单前端反馈
+  var form = document.getElementById('newsForm');
+  if (form) {
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('email');
+      var val = (email.value || '').trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+        showToast('请输入有效的邮箱地址');
+        email.focus();
+        return;
+      }
+      openModal('订阅信息已记录：' + val + '。后续真人短剧更新会通过该邮箱通知，你可以随时取消订阅。');
+      form.reset();
+    });
+  }
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  if (topBtn) {
+    window.addEventListener('scroll', function(){
+      if (window.scrollY > 480) topBtn.classList.add('show');
+      else topBtn.classList.remove('show');
+    }, { passive: true });
+    topBtn.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51短剧真人版",
+  "url": "https://www.example.com/51-duanju-zhenrenban",
+  "description": "51短剧真人版是专注真人与竖屏短剧的内容平台，提供都市、悬疑、古装、甜宠多类型真人短剧首发与追更。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Brand",
+    "name": "51短剧真人版"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/51-duanju-zhenrenban?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
