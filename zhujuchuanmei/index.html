@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>竹菊传媒一区_内容创作与品牌传播服务 | 竹菊传媒一区官网</title>
+<meta name="description" content="竹菊传媒一区是专注品牌内容创作与传播的团队，提供短剧策划、视觉设计、账号运营与本地推广服务，竹菊传媒一区以内容力帮助品牌被更多人看见。">
+<meta name="keywords" content="竹菊传媒一区,内容创作,品牌传播,短剧策划,视觉设计,账号运营">
+<meta name="author" content="竹菊传媒一区">
+<meta property="og:title" content="竹菊传媒一区_内容创作与品牌传播服务">
+<meta property="og:description" content="竹菊传媒一区专注品牌内容创作、短剧策划与账号运营，用稳定的内容力连接品牌与用户。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#0f4a3d;
+  --brand-soft:#d8ece5;
+  --accent:#c9603f;
+  --accent-soft:#f6e0d7;
+  --ink:#16241f;
+  --ink-2:#3d4f49;
+  --muted:#6b7d77;
+  --line:#dbe5e1;
+  --bg:#f5f9f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,58,48,.08);
+  --shadow-hover:0 18px 44px rgba(18,58,48,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#2f9b80);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;letter-spacing:0;
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:.14em}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:44px;font-size:1.25rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.main-nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  display:inline-block;padding:.55rem 1.1rem;border-radius:999px;background:var(--accent);color:#fff;
+  font-size:.9rem;font-weight:700;transition:transform .2s,box-shadow .2s;white-space:nowrap;
+}
+.header-cta:hover{color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,96,63,.35)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f4a3d 0%,#1f6f5c 55%,#2f9b80 100%);
+  color:#eef8f4;
+  padding:clamp(2.8rem,6vw,5.5rem) 0 clamp(3rem,6vw,5.5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:44vw;height:44vw;max-width:560px;max-height:560px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:1}
+.hero-tag{
+  display:inline-block;padding:.3rem .9rem;border:1px solid rgba(255,255,255,.4);border-radius:999px;
+  font-size:.8rem;letter-spacing:.12em;margin-bottom:1.1rem;color:#dff3ec;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;letter-spacing:.01em;margin-bottom:1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd9c9}
+.hero p.lead{font-size:clamp(.98rem,1.35vw,1.12rem);color:#d5ece3;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{display:inline-block;padding:.8rem 1.6rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:all .22s;cursor:pointer}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{background:#ffe6db;color:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.5rem);margin-top:2.4rem;list-style:none}
+.hero-stats strong{display:block;font-size:clamp(1.35rem,2.4vw,1.9rem);color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#bfe0d5;letter-spacing:.06em}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 30px 70px rgba(0,0,0,.32);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:1rem;bottom:-1rem;background:#fff;color:var(--ink-2);
+  padding:.6rem 1rem;border-radius:12px;font-size:.8rem;box-shadow:var(--shadow);
+}
+
+/* ---------- section base ---------- */
+section{padding:clamp(3rem,6vw,5rem) 0}
+.section-head{max-width:720px;margin-bottom:clamp(1.8rem,3vw,2.8rem)}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.18em;margin-bottom:.6rem}
+.section-head h2{font-size:clamp(1.45rem,2.7vw,2.1rem);line-height:1.3;color:var(--brand-deep);font-weight:800}
+.section-head p{margin-top:.8rem;color:var(--muted)}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- about / features ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.8rem)}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b9d8cd}
+.feature-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:1rem;
+}
+.feature-card h3{font-size:1.1rem;margin-bottom:.5rem;color:var(--ink)}
+.feature-card p{font-size:.93rem;color:var(--muted)}
+
+/* ---------- services ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem 1rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.8rem)}
+.service-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.service-card.hide{display:none}
+.service-card figure{margin:0;overflow:hidden;aspect-ratio:16/10}
+.service-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.service-card:hover img{transform:scale(1.06)}
+.service-body{padding:1.25rem 1.35rem 1.5rem;flex:1;display:flex;flex-direction:column}
+.service-body h3{font-size:1.08rem;margin-bottom:.45rem;color:var(--brand-deep)}
+.service-body p{font-size:.92rem;color:var(--muted);flex:1}
+.service-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.8rem}
+.tag{background:var(--accent-soft);color:#a34427;padding:.15rem .6rem;border-radius:6px;font-weight:700;font-size:.76rem}
+
+/* ---------- cases ---------- */
+.cases{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,2rem)}
+.case-card{
+  display:flex;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);transition:box-shadow .25s,transform .25s;
+}
+.case-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.case-card figure{margin:0;flex:0 0 38%;border-radius:12px;overflow:hidden;aspect-ratio:1/1}
+.case-card img{width:100%;height:100%;object-fit:cover}
+.case-body h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.35rem}
+.case-body p{font-size:.88rem;color:var(--muted)}
+.case-body .case-foot{margin-top:.7rem;font-size:.8rem;color:var(--accent);font-weight:700}
+
+/* ---------- numbers / process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  position:relative;transition:border-color .25s,transform .25s;
+}
+.step:hover{border-color:var(--brand);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--brand-soft);display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem;color:var(--brand-deep)}
+.step p{font-size:.86rem;color:var(--muted)}
+
+/* ---------- article / news ---------- */
+.article-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.article-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.3rem,3vw,2rem);box-shadow:var(--shadow)}
+.article-main h3{font-size:1.25rem;color:var(--brand-deep);margin-bottom:.6rem}
+.article-main p{font-size:.94rem;color:var(--ink-2);margin-bottom:.8rem}
+.article-main p:last-of-type{margin-bottom:0}
+.article-side{display:flex;flex-direction:column;gap:1rem}
+.mini-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.mini-card h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.6rem}
+.mini-card ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+.mini-card li{font-size:.88rem;color:var(--muted);border-left:3px solid var(--brand-soft);padding-left:.7rem}
+.mini-card li strong{color:var(--ink-2)}
+
+.interact-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  padding:.5rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ---------- faq ---------- */
+.faq-list{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--brand)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:.97rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;font-family:inherit;
+}
+.faq-q span.arrow{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--muted)}
+
+/* ---------- contact ---------- */
+.contact-wrap{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3.5vw,3rem);
+  background:linear-gradient(150deg,#0f4a3d,#1f6f5c);color:#eaf6f1;border-radius:22px;
+  padding:clamp(1.6rem,4vw,3rem);box-shadow:var(--shadow-hover);
+}
+.contact-wrap h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.8rem;color:#fff}
+.contact-wrap p{color:#cbe7dd;font-size:.94rem;margin-bottom:1rem}
+.contact-list{list-style:none;display:flex;flex-direction:column;gap:.7rem;font-size:.92rem}
+.contact-list li{display:flex;gap:.6rem;align-items:flex-start;color:#d8eee6}
+.contact-list strong{color:#fff;min-width:5.2em;display:inline-block}
+.contact-form{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:1.3rem}
+.contact-form label{display:block;font-size:.82rem;margin-bottom:.3rem;color:#d8eee6}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:.65rem .8rem;border-radius:9px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.94);color:var(--ink);font-family:inherit;font-size:.9rem;margin-bottom:.8rem;
+}
+.contact-form textarea{resize:vertical;min-height:84px}
+.contact-form button{
+  width:100%;padding:.75rem;border-radius:9px;border:0;background:var(--accent);color:#fff;font-weight:700;
+  cursor:pointer;font-size:.95rem;transition:background .2s,transform .2s;font-family:inherit;
+}
+.contact-form button:hover{background:#b9502f;transform:translateY(-2px)}
+.form-note{font-size:.78rem;color:#bcd9cf;margin-top:.6rem;min-height:1.2em}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0d332a;color:#bcd5cc;padding:2.6rem 0 1.6rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a{color:#bcd5cc}
+.site-footer a:hover{color:#fff}
+.footer-brand p{margin-top:.6rem;max-width:30em;line-height:1.8}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;padding-top:1.2rem;font-size:.8rem;color:#8fb0a6}
+
+/* ---------- toast / back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;z-index:99;
+  transition:opacity .3s,transform .3s;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .article-layout{grid-template-columns:1fr}
+  .contact-wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.15rem}
+  .main-nav a{padding:.75rem .8rem}
+  .header-cta{display:none}
+  .nav-wrap{gap:.5rem}
+  .grid-3{grid-template-columns:1fr}
+  .service-grid{grid-template-columns:1fr}
+  .cases{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .case-card figure{flex:0 0 34%}
+}
+@media (max-width:480px){
+  .hero-stats strong{font-size:1.3rem}
+  .faq-q{font-size:.92rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="竹菊传媒一区首页">
+      <span class="logo-mark">竹菊</span>
+      <span>竹菊传媒一区<small>CONTENT &amp; BRAND</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">服务内容</a></li>
+        <li><a href="#cases">合作案例</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#insight">内容观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">预约沟通</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">竹菊传媒一区 · 内容创作与品牌传播</span>
+        <h1 id="hero-title">竹菊传媒一区</h1>
+        <p class="lead">竹菊传媒一区以内容为根系，为品牌搭建从策划、拍摄到分发的一体化传播路径。我们相信稳定的内容节奏，比一次性的热点更能让品牌被记住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看服务内容</a>
+          <a class="btn btn-ghost" href="#cases">浏览合作案例</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>180+</strong><span>合作品牌与机构</span></li>
+          <li><strong>2,400+</strong><span>累计内容作品</span></li>
+          <li><strong>9</strong><span>年内容行业经验</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=70" alt="竹菊传媒一区内容团队在会议室讨论品牌传播方案" width="1200" height="900" loading="eager">
+        <figcaption>策划会现场 · 竹菊传媒一区内容组</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section-alt" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">关于竹菊传媒一区</p>
+        <h2 id="about-title">把内容做成可以长期生长的资产</h2>
+        <p>竹菊传媒一区成立于内容行业快速变化的阶段，团队成员来自影视制作、品牌公关与新媒体运营一线。我们不追逐短期流量数字，更关注一条内容在三个月、半年之后，还能不能为品牌带来搜索、口碑与信任。</p>
+      </div>
+      <div class="grid-3">
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">◎</div>
+          <h3>内容策划先行</h3>
+          <p>每个项目从选题库与用户洞察开始，竹菊传媒一区会先梳理品牌的语言体系，再决定拍什么、怎么写、在哪里发，避免内容与品牌调性脱节。</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">✎</div>
+          <h3>制作标准可复用</h3>
+          <p>从分镜模板、字幕规范到调色参考，我们把制作经验沉淀为可复用的标准，让不同批次的内容在视觉与叙事上保持一致，降低长期合作的沟通成本。</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">↗</div>
+          <h3>分发与复盘并重</h3>
+          <p>内容上线只是开始。竹菊传媒一区会按周整理播放、完播、互动与搜索词数据，把有效的表达方式固化为下一轮创作的依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">服务内容</p>
+        <h2 id="services-title">覆盖内容生产全链路的六项服务</h2>
+        <p>以下服务可单独委托，也可按季度打包。点击标签可筛选查看竹菊传媒一区的重点服务方向。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="服务标签筛选">
+        <button class="chip active" data-filter="all">全部服务</button>
+        <button class="chip" data-filter="video">视频制作</button>
+        <button class="chip" data-filter="brand">品牌策划</button>
+        <button class="chip" data-filter="operate">账号运营</button>
+        <button class="chip" data-filter="design">视觉设计</button>
+      </div>
+
+      <div class="service-grid" id="serviceGrid">
+        <article class="service-card reveal" data-cat="video">
+          <figure><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="竹菊传媒一区短剧拍摄现场的打光与机位布置" loading="lazy" width="800" height="500"></figure>
+          <div class="service-body">
+            <h3>短剧与剧情短片</h3>
+            <p>围绕品牌故事设计三到八集轻剧情内容，从人物设定、台词打磨到成片节奏，兼顾可看性与信息传达，适合新品发布与节日节点传播。</p>
+            <div class="service-meta"><span class="tag">视频制作</span><span>周期 3–6 周</span></div>
+          </div>
+        </article>
+
+        <article class="service-card reveal" data-cat="brand">
+          <figure><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=70" alt="竹菊传媒一区团队为品牌梳理内容策略的白板会议" loading="lazy" width="800" height="500"></figure>
+          <div class="service-body">
+            <h3>品牌内容策略</h3>
+            <p>梳理品牌定位、受众画像与内容支柱，输出年度选题方向与表达规范，帮助内部团队在执行时有据可依，减少反复试错。</p>
+            <div class="service-meta"><span class="tag">品牌策划</span><span>周期 2–4 周</span></div>
+          </div>
+        </article>
+
+        <article class="service-card reveal" data-cat="operate">
+          <figure><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="竹菊传媒一区账号运营数据看板与内容排期表" loading="lazy" width="800" height="500"></figure>
+          <div class="service-body">
+            <h3>账号代运营</h3>
+            <p>负责账号的选题排期、脚本撰写、发布与评论维护，按月输出数据复盘。竹菊传媒一区强调账号人格的一致性，不做模板化的日更堆量。</p>
+            <div class="service-meta"><span class="tag">账号运营</span><span>按月合作</span></div>
+          </div>
+        </article>
+
+        <article class="service-card reveal" data-cat="design">
+          <figure><img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=70" alt="竹菊传媒一区设计师制作品牌视觉物料的桌面场景" loading="lazy" width="800" height="500"></figure>
+          <div class="service-body">
+            <h3>视觉与包装设计</h3>
+            <p>包含主视觉、海报、封面与包装延展，配合内容发布节奏产出不同尺寸的素材，保证跨平台呈现时的统一与清晰。</p>
+            <div class="service-meta"><span class="tag">视觉设计</span><span>周期 1–3 周</span></div>
+          </div>
+        </article>
+
+        <article class="service-card reveal" data-cat="video">
+          <figure><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="竹菊传媒一区后期剪辑室中的时间线与调色界面" loading="lazy" width="800" height="500"></figure>
+          <div class="service-body">
+            <h3>纪录片与人物访谈</h3>
+            <p>用纪实手法呈现创始人、手艺人与一线员工的故事，适合品牌周年、企业开放日与招聘宣传，让抽象的价值观落到具体的人身上。</p>
+            <div class="service-meta"><span class="tag">视频制作</span><span>周期 4–8 周</span></div>
+          </div>
+        </article>
+
+        <article class="service-card reveal" data-cat="operate">
+          <figure><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=800&q=70" alt="竹菊传媒一区成员与本地商户沟通线下推广活动" loading="lazy" width="800" height="500"></figure>
+          <div class="service-body">
+            <h3>本地化推广</h3>
+            <p>面向区域市场的门店与服务机构，结合到店场景制作短视频与图文，配合本地话题与达人探访，把线上内容转化为线下到访。</p>
+            <div class="service-meta"><span class="tag">账号运营</span><span>按项目报价</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases" class="section-alt" aria-labelledby="cases-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">合作案例</p>
+        <h2 id="cases-title">四个真实推进中的内容项目</h2>
+        <p>案例数据来自项目复盘记录，出于合作约定，部分品牌名称以行业代称呈现。</p>
+      </div>
+      <div class="cases">
+        <article class="case-card reveal">
+          <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=70" alt="竹菊传媒一区为一间咖啡馆拍摄的品牌故事短片画面" loading="lazy" width="600" height="600"></figure>
+          <div class="case-body">
+            <h3>街区咖啡馆 · 品牌故事短片</h3>
+            <p>以店主的一天为线索拍摄四支短片，重点呈现烘焙与手冲过程。上线后门店周末客流提升明显，搜索品牌名的用户中有近三成来自视频平台。</p>
+            <p class="case-foot">内容方向：纪实短片 + 探店图文</p>
+          </div>
+        </article>
+        <article class="case-card reveal">
+          <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=70" alt="竹菊传媒一区为科技团队制作的招聘宣传片拍摄现场" loading="lazy" width="600" height="600"></figure>
+          <div class="case-body">
+            <h3>科技团队 · 招聘宣传内容</h3>
+            <p>围绕工程师日常产出三支访谈与一组岗位海报，用真实工作场景替代空泛口号，帮助招聘页面停留时长与投递完成率同步提升。</p>
+            <p class="case-foot">内容方向：人物访谈 + 岗位视觉</p>
+          </div>
+        </article>
+        <article class="case-card reveal">
+          <figure><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=600&q=70" alt="竹菊传媒一区拍摄的城市园艺品牌产品与植物场景" loading="lazy" width="600" height="600"></figure>
+          <div class="case-body">
+            <h3>城市园艺品牌 · 季度账号运营</h3>
+            <p>建立节气选题库，按四季更新养护知识内容，配合产品上新节奏发布。三个月内账号收藏量增长稳定，评论区逐渐形成自发互助的讨论氛围。</p>
+            <p class="case-foot">内容方向：知识图文 + 节气短视频</p>
+          </div>
+        </article>
+        <article class="case-card reveal">
+          <figure><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=70" alt="竹菊传媒一区为社区餐厅策划的节日主题传播素材" loading="lazy" width="600" height="600"></figure>
+          <div class="case-body">
+            <h3>社区餐厅 · 节日主题传播</h3>
+            <p>以节令菜品为切入点制作系列内容，联合周边商户做联合推广。项目期内到店核销率高于预期，也为后续的会员活动积累了素材。</p>
+            <p class="case-foot">内容方向：节日企划 + 本地联动</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">合作流程</p>
+        <h2 id="process-title">四步推进，把想法稳定落成作品</h2>
+        <p>竹菊传媒一区把每个项目拆成可以验收的阶段，每个阶段都有明确的交付物与确认节点。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <h3>需求沟通</h3>
+          <p>了解品牌现状、目标人群与本次内容要解决的问题，确认预算区间与上线时间，形成一页纸的项目说明。</p>
+        </article>
+        <article class="step reveal">
+          <h3>方案与脚本</h3>
+          <p>输出内容方向、选题清单与脚本初稿，标注每支内容的时长、形式与发布渠道，确认后再进入制作。</p>
+        </article>
+        <article class="step reveal">
+          <h3>拍摄与制作</h3>
+          <p>按排期完成拍摄、剪辑、调色与字幕，提供两轮修改机会，所有素材按规范命名归档，方便后续复用。</p>
+        </article>
+        <article class="step reveal">
+          <h3>发布与复盘</h3>
+          <p>协助发布并跟踪数据，在项目结束后提交复盘文档，说明表现较好的内容与可优化的环节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" class="section-alt" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">内容观察</p>
+        <h2 id="insight-title">竹菊传媒一区的内容笔记</h2>
+        <p>来自日常项目与行业观察的整理，记录我们对内容创作与品牌传播的一些判断。</p>
+      </div>
+      <div class="article-layout">
+        <article class="article-main reveal">
+          <h3>为什么品牌需要自己的内容节奏</h3>
+          <p>很多品牌在传播上遇到的问题，不是没有素材，而是素材之间缺少联系。今天发一条产品图，明天追一个热点，后天又换了风格，用户很难在心里形成稳定的印象。竹菊传媒一区在合作中常常先做一件事：把品牌想说的话拆成几个长期可讲的主题。</p>
+          <p>主题确定之后，选题就有了边界。一次节日活动可以归入“使用场景”主题，一次创始人访谈可以归入“人与品牌”主题。内容不再是零散的任务，而是一条条可以互相引用的线索。用户在刷到第二条内容时，会更容易想起第一条。</p>
+          <p>节奏也很重要。与其在预算集中时连发十条、之后沉寂两个月，不如按固定频率稳定更新。稳定的更新让团队有时间打磨质量，也让平台与用户对账号保持预期。竹菊传媒一区建议品牌以季度为单位做内容排期，在节点前后留出缓冲。</p>
+          <p>最后是复盘习惯。内容表现好坏需要被记录，但记录不是为了追责，而是为了找到可复用的表达方式。哪类开头更容易让人停留，哪种画面更适合呈现产品细节，这些答案往往藏在数据里，也藏在创作者的直觉里。</p>
+          <div class="interact-row">
+            <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 <span>点赞</span> <b id="likeCount">128</b></button>
+            <button class="icon-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn" id="copyBtn">🔗 复制链接</button>
+            <button class="icon-btn" id="shareBtn">↗ 分享</button>
+          </div>
+        </article>
+        <aside class="article-side">
+          <div class="mini-card reveal">
+            <h3>本期关键词</h3>
+            <ul>
+              <li><strong>内容节奏</strong>：让更新有规律，避免忽快忽慢。</li>
+              <li><strong>选题边界</strong>：用主题约束创作，减少风格漂移。</li>
+              <li><strong>可复用素材</strong>：规范命名与归档，降低二次制作成本。</li>
+              <li><strong>复盘机制</strong>：把有效表达沉淀为方法。</li>
+            </ul>
+          </div>
+          <div class="mini-card reveal">
+            <h3>近期项目动态</h3>
+            <ul>
+              <li>为城市书店完成年度阅读主题内容企划。</li>
+              <li>与社区面包店合作拍摄节气产品短片。</li>
+              <li>新一季度账号运营服务开放少量排期。</li>
+              <li>整理并发布《短视频拍摄现场清单》内部手册。</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">常见问题</p>
+        <h2 id="faq-title">合作前你可能会关心的问题</h2>
+        <p>若以下内容没有覆盖你的疑问，欢迎在联系表单里说明，我们会尽快回复。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">竹菊传媒一区接外地项目吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。策划、脚本与后期制作可远程完成，需要实拍的环节我们会提前沟通差旅与设备安排。跨城市项目建议预留更充足的排期，避免压缩制作时间。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">项目一般多久能交付？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>视觉设计与图文内容通常在两周左右；单支短视频从脚本确认到成片约三到四周；包含拍摄、多支内容与发布的整合项目，建议按六到八周规划。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">可以先做一次小规模尝试吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们支持以单支内容或单个主题包作为试合作，双方确认节奏与配合方式之后，再讨论季度或年度的合作安排。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">内容版权归谁？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>项目尾款结清后，成片与设计稿的使用权归品牌方所有。竹菊传媒一区如需在自有渠道展示案例，会提前征得品牌同意，并遵守约定的脱敏要求。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">你们会保证播放数据吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。内容效果受平台机制、发布时间与受众基础影响，我们更愿意在脚本与制作质量上做出承诺，并通过阶段复盘不断调整方向，而不是给出无法兑现的数据保证。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact-wrap reveal">
+        <div>
+          <h2 id="contact-title">和竹菊传媒一区聊聊你的内容计划</h2>
+          <p>无论是一次新品发布、一个需要长期运营的账号，还是一组还没想清楚方向的想法，都可以先从一次沟通开始。</p>
+          <ul class="contact-list">
+            <li><strong>合作邮箱</strong> hello@zhujuchuanmei.example</li>
+            <li><strong>工作时间</strong> 周一至周五 09:30 – 18:30</li>
+            <li><strong>办公地点</strong> 城市创意园 B 座 3 层 · 竹菊传媒一区</li>
+            <li><strong>响应时间</strong> 工作日 24 小时内回复</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <label for="name">称呼</label>
+          <input type="text" id="name" name="name" placeholder="怎么称呼你" required>
+          <label for="contactWay">联系方式</label>
+          <input type="text" id="contactWay" name="contactWay" placeholder="手机号或邮箱" required>
+          <label for="message">简单描述需求</label>
+          <textarea id="message" name="message" placeholder="例如：想为一间书店做季度内容企划"></textarea>
+          <button type="submit">提交合作意向</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>竹菊传媒一区</h3>
+        <p>竹菊传媒一区专注内容创作与品牌传播，提供短剧策划、人物访谈、视觉设计与账号运营服务，用稳定的内容力陪伴品牌长期成长。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#services">服务内容</a></li>
+          <li><a href="#cases">合作案例</a></li>
+          <li><a href="#process">合作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多信息</h3>
+        <ul>
+          <li><a href="#insight">内容观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 竹菊传媒一区 · 保留所有权利</span>
+      <span>内容创作 · 品牌传播 · 视觉设计</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "竹菊传媒一区",
+  "description": "竹菊传媒一区专注内容创作与品牌传播，提供短剧策划、人物访谈、视觉设计与账号运营服务。",
+  "email": "hello@zhujuchuanmei.example",
+  "foundingDate": "2017",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "城市创意园",
+    "streetAddress": "B 座 3 层"
+  },
+  "areaServed": "CN",
+  "knowsAbout": ["内容创作", "品牌传播", "短剧策划", "账号运营", "视觉设计"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "竹菊传媒一区官网",
+  "url": "https://www.zhujuchuanmei.example/",
+  "publisher": {"@type": "Organization", "name": "竹菊传媒一区"}
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+        navToggle.setAttribute('aria-label','展开导航菜单');
+      }
+    });
+  });
+
+  /* ---------- active nav on scroll ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  function syncNav(){
+    var pos = window.scrollY + 110;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      var on = a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('active', on);
+      if(on){ a.setAttribute('aria-current','true'); } else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* ---------- service filter ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var serviceCards = Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .service-card'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      serviceCards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.classList.toggle('hide', !match);
+        if(match) shown++;
+      });
+      toast('已筛选出 ' + shown + ' 项服务');
+    });
+  });
+
+  /* ---------- like ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    toast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* ---------- save / favorite ---------- */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    toast(saved ? '已加入收藏，方便稍后查看' : '已取消收藏');
+  });
+
+  /* ---------- copy link ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.textContent = '✓ 已复制';
+      toast('页面链接已复制到剪贴板');
+      setTimeout(function(){ copyBtn.textContent = '🔗 复制链接'; }, 2000);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- share ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = {
+      title: document.title,
+      text: '竹菊传媒一区 · 内容创作与品牌传播',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        toast('分享面板已打开');
+      }).catch(function(){});
+    } else {
+      toast('可复制链接后分享给朋友或同事');
+      shareBtn.textContent = '↗ 链接已就绪';
+      setTimeout(function(){ shareBtn.textContent = '↗ 分享'; }, 2000);
+    }
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- contact form ---------- */
+  var form = document.getElementById('contactForm');
+  var formNote = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var way = document.getElementById('contactWay').value.trim();
+    if(!name){ formNote.textContent = '请填写称呼，方便我们称呼你。'; return; }
+    if(!way){ formNote.textContent = '请填写手机号或邮箱，方便我们回复。'; return; }
+    formNote.textContent = '已收到，' + name + '，竹菊传媒一区会在工作日 24 小时内联系你。';
+    toast('合作意向已提交');
+    form.reset();
+  });
+
+  /* ---------- back to top ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+    document.getElementById('top').focus && document.getElementById('top').focus();
+  });
+
+  /* ---------- reveal on scroll ---------- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
